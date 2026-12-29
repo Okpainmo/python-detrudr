@@ -13,6 +13,8 @@ from detector import DetectionEngine
 from monitor import follow_log_file
 
 
+import utils.transport
+import utils.session
 def load_config(path: str) -> dict:
     with open(path, "r", encoding="utf-8") as handle:
         return yaml.safe_load(handle)
